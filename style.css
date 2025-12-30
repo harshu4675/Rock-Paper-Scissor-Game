@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Orbitron", sans-serif;
+}
+
+.game-container {
+  width: 380px;
+  padding: 25px;
+  background: #020617;
+  border-radius: 16px;
+  box-shadow: 0 0 30px #38bdf8;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+.mode-toggle button {
+  padding: 8px 15px;
+  border: none;
+  margin: 5px;
+  border-radius: 8px;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+}
+
+.mode-toggle .active {
+  background: #38bdf8;
+  color: black;
+}
+
+.player-labels {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  color: #94a3b8;
+}
+
+.choices {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.choice {
+  width: 80px;
+  height: 80px;
+  background: #1e293b;
+  border-radius: 50%;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choice:hover {
+  transform: scale(1.15);
+  background: #38bdf8;
+  color: black;
+}
+
+.result {
+  margin: 15px 0;
+  font-size: 18px;
+  min-height: 30px;
+}
+
+.score {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.history {
+  max-height: 140px;
+  overflow-y: auto;
+  font-size: 12px;
+  text-align: left;
+  background: #020617;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.history div {
+  margin-bottom: 5px;
+  color: #94a3b8;
+}
+
+.btn-reset {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #ef4444;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
